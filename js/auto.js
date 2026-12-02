@@ -314,8 +314,8 @@ const AUTO_DATA = {
       "auto": true
     },
     {
-      "title": "《洛克王国》2026洛克王国 秋季官宣",
-      "url": "http://news.17173.com/content/08252026/215044031.shtml",
+      "title": "《洛克王国》丰稔季（上）主题玩法情报公开",
+      "url": "http://news.17173.com/content/08252026/214919269.shtml",
       "publish": "2026-08-25",
       "source": "17173 资讯",
       "tag": "页游资讯",
@@ -323,6 +323,14 @@ const AUTO_DATA = {
     }
   ],
   "strategy": [
+    {
+      "title": "洛克王国世界冰雪大作战活动分享 洛克王国世界冰雪大作战有什么",
+      "url": "https://www.9game.cn/lkwgsy/12243085.html",
+      "publish": "2026-12-02",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
     {
       "title": "洛克王国世界呆呆铃家族分享 洛克王国世界呆呆铃家族如何",
       "url": "https://www.9game.cn/lkwgsy/12224683.html",
@@ -791,14 +799,6 @@ const AUTO_DATA = {
       "title": "洛克王国世界瑰眼仔家族是什么 洛克王国世界瑰眼仔家族介绍",
       "url": "https://www.9game.cn/lkwgsy/12127708.html",
       "publish": "2026-10-10",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "洛克王国世界豆丁鱼家族分享 洛克王国世界豆丁鱼家族如何",
-      "url": "https://www.9game.cn/lkwgsy/12117972.html",
-      "publish": "2026-10-02",
       "source": "9game 洛克王国手游频道",
       "category": "pve",
       "auto": true
