@@ -2,6 +2,30 @@
 const AUTO_DATA = {
   "announcements": [
     {
+      "title": "《洛克王国》是非人哉联动周边吗？这次轮到我在枫雪庆典画地为牢了！",
+      "url": "http://news.17173.com/content/12022026/214230674.shtml",
+      "publish": "2026-12-02",
+      "source": "17173 资讯",
+      "tag": "页游资讯",
+      "auto": true
+    },
+    {
+      "title": "《洛克王国》12月4日更新速递——骑马柴可",
+      "url": "http://news.17173.com/content/12022026/204017448.shtml",
+      "publish": "2026-12-02",
+      "source": "17173 资讯",
+      "tag": "页游资讯",
+      "auto": true
+    },
+    {
+      "title": "洛克王国12月4日更新速递",
+      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202612/994006.shtml",
+      "publish": "2026-12-02",
+      "source": "洛克王国官网（页游频道）",
+      "tag": "页游官方公告",
+      "auto": true
+    },
+    {
       "title": "《洛克王国》【联动爆料】前方高能，藕霸驾到！哪吒要在枫雪庆典开播了？快来围观吧！",
       "url": "http://news.17173.com/content/11272026/202925462.shtml",
       "publish": "2026-11-27",
@@ -295,30 +319,6 @@ const AUTO_DATA = {
       "publish": "2026-09-02",
       "source": "洛克王国官网（页游频道）",
       "tag": "页游官方公告",
-      "auto": true
-    },
-    {
-      "title": "《洛克王国》8月28日更新速递",
-      "url": "http://news.17173.com/content/08262026/205313741.shtml",
-      "publish": "2026-08-26",
-      "source": "17173 资讯",
-      "tag": "页游资讯",
-      "auto": true
-    },
-    {
-      "title": "洛克王国8月28日更新速递",
-      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202608/990308.shtml",
-      "publish": "2026-08-26",
-      "source": "洛克王国官网（页游频道）",
-      "tag": "页游官方公告",
-      "auto": true
-    },
-    {
-      "title": "《洛克王国》2026洛克王国 秋季官宣",
-      "url": "http://news.17173.com/content/08252026/215044031.shtml",
-      "publish": "2026-08-25",
-      "source": "17173 资讯",
-      "tag": "页游资讯",
       "auto": true
     }
   ],
