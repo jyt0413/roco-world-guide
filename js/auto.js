@@ -324,6 +324,22 @@ const AUTO_DATA = {
   ],
   "strategy": [
     {
+      "title": "洛克王国世界冰雪大作战玩法介绍与活动奖励一览",
+      "url": "https://www.9game.cn/lkwgsy/12253463.html",
+      "publish": "2026-12-04",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
+    {
+      "title": "洛克王国世界冰雪大作战怎么玩 洛克王国世界冰雪大作战介绍",
+      "url": "https://www.9game.cn/lkwgsy/12251537.html",
+      "publish": "2026-12-04",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
+    {
       "title": "洛克王国世界冰雪大作战活动分享 洛克王国世界冰雪大作战有什么",
       "url": "https://www.9game.cn/lkwgsy/12243085.html",
       "publish": "2026-12-02",
@@ -782,22 +798,6 @@ const AUTO_DATA = {
     {
       "title": "洛克王国世界奔波鼠技能属性全解析",
       "url": "https://www.9game.cn/lkwgsy/11701676.html",
-      "publish": "2026-10-10",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "洛克王国世界公平鸽怎么样 洛克王国世界公平鸽介绍",
-      "url": "https://www.9game.cn/lkwgsy/12127688.html",
-      "publish": "2026-10-10",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "洛克王国世界瑰眼仔家族是什么 洛克王国世界瑰眼仔家族介绍",
-      "url": "https://www.9game.cn/lkwgsy/12127708.html",
       "publish": "2026-10-10",
       "source": "9game 洛克王国手游频道",
       "category": "pve",
