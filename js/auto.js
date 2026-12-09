@@ -2,6 +2,14 @@
 const AUTO_DATA = {
   "announcements": [
     {
+      "title": "洛克王国12月11日更新速递",
+      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202612/994248.shtml",
+      "publish": "2026-12-09",
+      "source": "洛克王国官网（页游频道）",
+      "tag": "页游官方公告",
+      "auto": true
+    },
+    {
       "title": "《洛克王国》是非人哉联动周边吗？这次轮到我在枫雪庆典画地为牢了！",
       "url": "http://news.17173.com/content/12022026/214230674.shtml",
       "publish": "2026-12-02",
@@ -311,14 +319,6 @@ const AUTO_DATA = {
       "publish": "2026-09-02",
       "source": "17173 资讯",
       "tag": "页游资讯",
-      "auto": true
-    },
-    {
-      "title": "洛克王国9月4日更新速递",
-      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202609/990618.shtml",
-      "publish": "2026-09-02",
-      "source": "洛克王国官网（页游频道）",
-      "tag": "页游官方公告",
       "auto": true
     }
   ],
