@@ -313,15 +313,23 @@
       "auto": true
     },
     {
-      "title": "《洛克王国》9月18日更新速递——丰絮蒲公英",
-      "url": "http://news.17173.com/content/09162026/211222951.shtml",
+      "title": "洛克王国9月18日更新速递",
+      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202609/991162.shtml",
       "publish": "2026-09-16",
-      "source": "17173 资讯",
-      "tag": "页游资讯",
+      "source": "洛克王国官网（页游频道）",
+      "tag": "页游官方公告",
       "auto": true
     }
   ],
   "strategy": [
+    {
+      "title": "洛克王国世界奔波鼠技能属性全解析",
+      "url": "https://www.9game.cn/lkwgsy/11701676.html",
+      "publish": "2026-12-23",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
     {
       "title": "洛克王国世界S6赛季精灵有哪些 洛克王国世界S6赛季精灵介绍",
       "url": "https://www.9game.cn/lkwgsy/12308828.html",
@@ -789,14 +797,6 @@
     {
       "title": "洛克王国世界9月30日版本更新分享 洛克王国世界9月30日版本有什么",
       "url": "https://www.9game.cn/lkwgsy/12128296.html",
-      "publish": "2026-10-10",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "《洛克王国世界》农场浇水施肥指南推荐",
-      "url": "https://www.9game.cn/lkwgsy/11701863.html",
       "publish": "2026-10-10",
       "source": "9game 洛克王国手游频道",
       "category": "pve",
