@@ -1,6 +1,22 @@
 {
   "announcements": [
     {
+      "title": "《洛克王国》宫里的世界联动开启！小洛克们，进宫查岗啦！",
+      "url": "http://news.17173.com/content/12212026/180932342.shtml",
+      "publish": "2026-12-21",
+      "source": "17173 资讯",
+      "tag": "手游资讯",
+      "auto": true
+    },
+    {
+      "title": "《洛克王国》12月18日更新速递——枫雪镇系列宠物",
+      "url": "http://news.17173.com/content/12162026/182939519.shtml",
+      "publish": "2026-12-16",
+      "source": "17173 资讯",
+      "tag": "页游资讯",
+      "auto": true
+    },
+    {
       "title": "洛克王国12月18日更新速递",
       "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202612/994491.shtml",
       "publish": "2026-12-16",
@@ -300,22 +316,6 @@
       "title": "洛克王国9月18日更新速递",
       "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202609/991162.shtml",
       "publish": "2026-09-16",
-      "source": "洛克王国官网（页游频道）",
-      "tag": "页游官方公告",
-      "auto": true
-    },
-    {
-      "title": "《洛克王国》9月25日三丽鸥家族x洛克王国联动活动（下期）情报公开",
-      "url": "http://news.17173.com/content/09142026/204728949.shtml",
-      "publish": "2026-09-14",
-      "source": "17173 资讯",
-      "tag": "页游资讯",
-      "auto": true
-    },
-    {
-      "title": "洛克王国9月11日更新速递",
-      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202609/990838.shtml",
-      "publish": "2026-09-09",
       "source": "洛克王国官网（页游频道）",
       "tag": "页游官方公告",
       "auto": true
