@@ -2,6 +2,14 @@
 const AUTO_DATA = {
   "announcements": [
     {
+      "title": "洛克王国12月25日更新速递",
+      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202612/994732.shtml",
+      "publish": "2026-12-23",
+      "source": "洛克王国官网（页游频道）",
+      "tag": "页游官方公告",
+      "auto": true
+    },
+    {
       "title": "《洛克王国》宫里的世界联动开启！小洛克们，进宫查岗啦！",
       "url": "http://news.17173.com/content/12212026/180932342.shtml",
       "publish": "2026-12-21",
@@ -312,17 +320,17 @@ const AUTO_DATA = {
       "source": "17173 资讯",
       "tag": "页游资讯",
       "auto": true
-    },
-    {
-      "title": "洛克王国9月18日更新速递",
-      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202609/991162.shtml",
-      "publish": "2026-09-16",
-      "source": "洛克王国官网（页游频道）",
-      "tag": "页游官方公告",
-      "auto": true
     }
   ],
   "strategy": [
+    {
+      "title": "洛克王国世界S6赛季精灵有哪些 洛克王国世界S6赛季精灵介绍",
+      "url": "https://www.9game.cn/lkwgsy/12308828.html",
+      "publish": "2026-12-23",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
     {
       "title": "洛克王国世界冰雪大作战玩法介绍与活动奖励一览",
       "url": "https://www.9game.cn/lkwgsy/12253463.html",
@@ -790,14 +798,6 @@ const AUTO_DATA = {
     {
       "title": "《洛克王国世界》农场浇水施肥指南推荐",
       "url": "https://www.9game.cn/lkwgsy/11701863.html",
-      "publish": "2026-10-10",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "洛克王国世界奔波鼠技能属性全解析",
-      "url": "https://www.9game.cn/lkwgsy/11701676.html",
       "publish": "2026-10-10",
       "source": "9game 洛克王国手游频道",
       "category": "pve",
