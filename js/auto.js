@@ -324,6 +324,14 @@ const AUTO_DATA = {
   ],
   "strategy": [
     {
+      "title": "洛克王国晨兴蜜蜂技能表是什么",
+      "url": "https://www.9game.cn/lkwgsy/11705252.html",
+      "publish": "2026-12-26",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
+    {
       "title": "洛克王国世界S6赛季共绘祈愿怎么玩？活动玩法与奖励详解",
       "url": "https://www.9game.cn/lkwgsy/12317204.html",
       "publish": "2026-12-26",
@@ -791,14 +799,6 @@ const AUTO_DATA = {
       "title": "洛克王国世界奔波鼠怎么样 洛克王国世界奔波鼠说明",
       "url": "https://www.9game.cn/lkwgsy/12148517.html",
       "publish": "2026-10-20",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "洛克王国世界公平鸽怎么样 公平鸽技能与获取全面介绍",
-      "url": "https://www.9game.cn/lkwgsy/12146708.html",
-      "publish": "2026-10-19",
       "source": "9game 洛克王国手游频道",
       "category": "pve",
       "auto": true
