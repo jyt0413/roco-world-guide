@@ -324,6 +324,38 @@ const AUTO_DATA = {
   ],
   "strategy": [
     {
+      "title": "洛克王国世界S6赛季共绘祈愿怎么玩？活动玩法与奖励详解",
+      "url": "https://www.9game.cn/lkwgsy/12317204.html",
+      "publish": "2026-12-26",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
+    {
+      "title": "洛克王国世界南圣兽雀羽技能相似宠物有什么 南圣兽雀羽技能相似宠物介绍",
+      "url": "https://www.9game.cn/lkwgsy/11704696.html",
+      "publish": "2026-12-26",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
+    {
+      "title": "洛克王国世界仪式者技能怎么搭配 仪式者技能搭配推荐",
+      "url": "https://www.9game.cn/lkwgsy/11704694.html",
+      "publish": "2026-12-26",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
+    {
+      "title": "洛克王国世界宠物图鉴有什么",
+      "url": "https://www.9game.cn/lkwgsy/11703400.html",
+      "publish": "2026-12-26",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
+    {
       "title": "2026高人气类似洛克王国手机游戏推荐合集",
       "url": "https://www.9game.cn/lkwgsy/12315990.html",
       "publish": "2026-12-25",
@@ -767,38 +799,6 @@ const AUTO_DATA = {
       "title": "洛克王国世界公平鸽怎么样 公平鸽技能与获取全面介绍",
       "url": "https://www.9game.cn/lkwgsy/12146708.html",
       "publish": "2026-10-19",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "洛克王国世界9月30日版本更新了什么？新玩法福利内容一览",
-      "url": "https://www.9game.cn/lkwgsy/12146707.html",
-      "publish": "2026-10-19",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "洛克王国世界公平鸽分享 洛克王国世界公平鸽详解",
-      "url": "https://www.9game.cn/lkwgsy/12136976.html",
-      "publish": "2026-10-14",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "洛克王国世界瑰眼仔家族分享 洛克王国世界瑰眼仔家族如何",
-      "url": "https://www.9game.cn/lkwgsy/12134397.html",
-      "publish": "2026-10-13",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "洛克王国晨兴蜜蜂技能表是什么",
-      "url": "https://www.9game.cn/lkwgsy/11705252.html",
-      "publish": "2026-10-11",
       "source": "9game 洛克王国手游频道",
       "category": "pve",
       "auto": true
