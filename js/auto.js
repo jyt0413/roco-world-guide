@@ -324,6 +324,14 @@ const AUTO_DATA = {
   ],
   "strategy": [
     {
+      "title": "洛克王国世界S6赛季精灵有哪些 洛克王国手游S6赛季精灵全盘点",
+      "url": "https://www.9game.cn/lkwgsy/12320256.html",
+      "publish": "2026-12-27",
+      "source": "9game 洛克王国手游频道",
+      "category": "pve",
+      "auto": true
+    },
+    {
       "title": "洛克王国晨兴蜜蜂技能表是什么",
       "url": "https://www.9game.cn/lkwgsy/11705252.html",
       "publish": "2026-12-26",
@@ -790,14 +798,6 @@ const AUTO_DATA = {
     {
       "title": "洛克王国世界小黑猫家族怎么样 洛克王国世界小黑猫家族介绍",
       "url": "https://www.9game.cn/lkwgsy/12148441.html",
-      "publish": "2026-10-20",
-      "source": "9game 洛克王国手游频道",
-      "category": "pve",
-      "auto": true
-    },
-    {
-      "title": "洛克王国世界奔波鼠怎么样 洛克王国世界奔波鼠说明",
-      "url": "https://www.9game.cn/lkwgsy/12148517.html",
       "publish": "2026-10-20",
       "source": "9game 洛克王国手游频道",
       "category": "pve",
