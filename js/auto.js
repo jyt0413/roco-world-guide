@@ -2,6 +2,14 @@
 const AUTO_DATA = {
   "announcements": [
     {
+      "title": "《洛克王国》宫里的世界x洛克王国联动即将开启！！1月1日版本更新活动情报公开！",
+      "url": "http://news.17173.com/content/12282026/203440835.shtml",
+      "publish": "2026-12-28",
+      "source": "17173 资讯",
+      "tag": "手游资讯",
+      "auto": true
+    },
+    {
       "title": "《洛克王国》12月25日更新速递——华魇萌少",
       "url": "http://news.17173.com/content/12232026/201924320.shtml",
       "publish": "2026-12-23",
@@ -308,14 +316,6 @@ const AUTO_DATA = {
     {
       "title": "洛克王国10月2日更新速递",
       "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202609/991453.shtml",
-      "publish": "2026-09-23",
-      "source": "洛克王国官网（页游频道）",
-      "tag": "页游官方公告",
-      "auto": true
-    },
-    {
-      "title": "洛克王国9月25日更新速递",
-      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202609/991451.shtml",
       "publish": "2026-09-23",
       "source": "洛克王国官网（页游频道）",
       "tag": "页游官方公告",
