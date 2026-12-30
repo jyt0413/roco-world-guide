@@ -314,8 +314,8 @@ const AUTO_DATA = {
       "auto": true
     },
     {
-      "title": "洛克王国10月2日更新速递",
-      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202609/991453.shtml",
+      "title": "洛克王国9月25日更新速递",
+      "url": "https://roco.qq.com/webplat/info/news_version3/397/11016/11018/m8584/202609/991451.shtml",
       "publish": "2026-09-23",
       "source": "洛克王国官网（页游频道）",
       "tag": "页游官方公告",
